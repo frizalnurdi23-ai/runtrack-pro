@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RunTrack Pro</string>
+    <string name="title_activity_main">RunTrack Pro</string>
+    <string name="package_name">com.andika.runtrack</string>
+    <string name="custom_url_scheme">com.andika.runtrack</string>
+</resources>
