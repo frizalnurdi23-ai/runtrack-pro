@@ -18,7 +18,8 @@ jobs:
           node-version: '20'
       - name: Install & Sync
         run: |
-          npm install
+          rm -f package-lock.json
+          npm install --legacy-peer-deps
           npx cap sync android
       - name: Build APK
         run: |
